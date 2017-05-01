@@ -5,7 +5,7 @@ Shapes is a shapes editor written in Microsoft Small Basic programming language.
 
 This project is from [Small SVG Editor](https://smallsvgeditor.codeplex.com/).
 
-![](Home_Shapes2_0b.PNG)
+![](https://github.com/nonkit/Shapes/wiki/Home_Shapes2_0b.PNG)
 
 There are two reasons to upload this Small Basic program to CodePlex.
 1. Shapes is too large to Publish to Small Basic Source Listing server.
@@ -14,7 +14,7 @@ There are two reasons to upload this Small Basic program to CodePlex.
 ## Latest Version
 Version 2.2b
 ## Download
-[DOWNLOADS](https://shapesinsmallbasic.codeplex.com/releases/view/611360)
+[DOWNLOADS](https://github.com/nonkit/Shapes/blob/master/Shapes2_2b.zip)
 ## Source Code
 [SOURCE CODE](https://github.com/nonkit/Shapes)
 ## Program ID
