@@ -1,10 +1,10 @@
 # Shapes 2.x Users Guide
-February 5, 2015
+May 1, 2017
 Nonki Takahashi
 
 ## Download
 
-Download zip file from [DOWNLOADS](https://smallsvgeditor.codeplex.com/releases/view/611360).
+Download zip file from [Releases](https://github.com/nonkit/Shapes/releases/tag/v2.2b).
 
 ## Menu
 
