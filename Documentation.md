@@ -1,7 +1,7 @@
 # Documentation
 ## FOR USE
-- [Shapes 2.2b Release Notes](https://shapesinsmallbasic.codeplex.com/releases/view/617852) (for Small Basic 1.2)
-- [Shapes 2.1b Release Notes](https://shapesinsmallbasic.codeplex.com/releases/view/611360) (for Small Basic 1.0)
+- [Shapes 2.2b Release Notes](https://github.com/nonkit/Shapes/releases/tag/v2.2b) (for Small Basic 1.2)
+- [Shapes 2.1b Release Notes](https://github.com/nonkit/Shapes/releases/tag/v2.1b) (for Small Basic 1.0)
 - [Shapes 2.x Users Guide](Shapes-2.x-Users-Guide) (under construction)
 - [TechNet Wiki > Small Basic: Shapes Editor](http://social.technet.microsoft.com/wiki/contents/articles/18742.small-basic-shapes-editor.aspx)
 ## FOR DEVELOPMENT
