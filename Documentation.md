@@ -11,5 +11,5 @@
 - [TechNet Wiki > Small Basic: Revision Control](http://social.technet.microsoft.com/wiki/contents/articles/28660.small-basic-revision-control.aspx)
 - [File Unit Test 2.1](File-Unit-Test-2.1)
 - [Mouse Debug Code](Mouse-Debug-Code)
-- [PowerPoint VBA - GetShapes Macro](PowerPoint-VBA---GetShapes-Macro)
+- [PowerPoint VBA - GetShapes Macro](PowerPoint-VBA-—-GetShapes-Macro)
 ____
