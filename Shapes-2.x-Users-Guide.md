@@ -33,7 +33,7 @@ There are following menus.
 
 Click Open menu to read shapes from saved file. On the textbox on Open popup window, enter filename of the saved SVG.  Or you can paste SVG text to multi-line textbox (filename may be empty).
 
-Click Save menu to save shapes to SVG file.  Enter filename of the SVG file and push {"["}OK{"](_}OK{_)"} button.  Or on the multi-line textbox on Save popup window, push Ctrl{"+"}A and Ctrl{"+"}C to copy the source code, paste it to  your text editor and save it as a SVG file.
+Click Save menu to save shapes to SVG file.  Enter filename of the SVG file and push [OK] button.  Or on the multi-line textbox on Save popup window, push Ctrl+A and Ctrl+C to copy the source code, paste it to  your text editor and save it as a SVG file.
 
 ### Cut, Copy and Paste
 
