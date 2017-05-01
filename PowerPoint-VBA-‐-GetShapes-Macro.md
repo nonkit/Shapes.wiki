@@ -4,13 +4,13 @@ Following code is a sample of GetShapes macro for PowerPoint VBA.  This macro co
 
 ## How To Use
 * Create blank presentation with PowerPoint.
-* {"[VIEW](VIEW) [Macros](Macros)"}, enter GetShapes in {"[Macro name](Macro-name)"}, {"[Create](Create)"} and replace code listed below.
+* [VIEW] [Macros], enter GetShapes in [Macro name], [Create] and replace code listed below.
 * Remove shapes and text (except left top rectangle sized 21.1 cm x15.1 cm) if exists.
 * Draw picture with shapes (and textboxes).
-* {"[VIEW](VIEW) [Macros](Macros) [GetShapes](GetShapes) [Run](Run)"} for each slide.
+* [VIEW] [Macros] [GetShapes] [Run] for each slide.
 * Copy generated code in subroutine Shapes_init a sample program [SJG122](http://smallbasic.com/program/?SJG122). 
 * Modify iMax to the number of elements of shape array in SJG122.
-* {"[Run](Run)"}
+* [Run]
 ## Supported Shapes
 * Rectangle, Oval, Isosceles Triangle, Line, Trapezoid, Hexagon, TextBox
 ## Known Issues
@@ -19,7 +19,7 @@ Following code is a sample of GetShapes macro for PowerPoint VBA.  This macro co
 * Border in trapezoid or hexagon may runs off.
 * Trapezoid and hexagon are not supported Shapes editor yet.
 
-{{
+```
 Sub GetShapes()
     ' Get shapes array from PowerPoint VBA
     ' Version 0.4
@@ -56,7 +56,7 @@ Sub GetShapes()
                     func = "hex"
                 End If
             End If
-            s1(i) = "  shape[" & (.ZOrderPosition - 1) & "](_-&-(.ZOrderPosition---1)-&-_) = ""func=" & func
+            s1(i) = "  shape[" & (.ZOrderPosition - 1) & "] = ""func=" & func
             If func = "text" Then
                 If .TextFrame.TextRange.Font.Bold Then
                     fb = "True"
@@ -210,7 +210,7 @@ Function Min(number1 As Integer, number2 As Integer) As Integer
         Min = number2
     End If
 End Function
-}}
+```
 ## See Also
 [Small Basic: GetShapes VBA: PowerPoint Macro-Enabled Presentation](http://gallery.technet.microsoft.com/Small-Basic-GetShapes-VBA-f8272e03)
-----
+____
