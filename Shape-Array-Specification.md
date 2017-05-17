@@ -1,6 +1,6 @@
 # Shape Array Specification
 
-Version 2.0.4<br>
+Version 2.0.5<br>
 Nonki Takahashi
 
 ## Purpose
@@ -32,7 +32,7 @@ In the shape array, following indices are used.
 - **fs** - the font size for a text.
 - **fb** - "TRUE" if font bold for a text.
 - **fi** - "TRUE" if font italic for a text.
-- **name** - the name of the shape.
+- **name** - the user defined name of the shape.
 - **obj** - (internal use only) the system provided shape name. 
 - **rx** - (internal use only) the x co-ordinate of original point for rotated shape. 
 - **ry** - (internal use only) the y co-ordinate of original point for rotated shape. 
