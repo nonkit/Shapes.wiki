@@ -1,6 +1,6 @@
 # Shape Array Specification
 
-Version 2.0.5<br>
+Version 2.0.6<br>
 Nonki Takahashi
 
 ## Purpose
@@ -62,4 +62,4 @@ These functions are read only and converted other functions above.
 - **Group_Show** - shows a group of shapes. 
 ___
 ## See Also 
-- [Group Array Specification](https://github.com/nonkit/SmallWikiPad/wiki/Group-Array-Specification) 
+- [Group Array Specification](https://github.com/nonkit/Anime/wiki/Group-Array-Specification) 
