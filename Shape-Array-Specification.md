@@ -28,6 +28,7 @@ In the shape array, following indices are used.
 - **y2** - the y co-ordinate for the second point a line or for the left base point of an isosceles triangle.
 - **x3** - the x co-ordinate for the right base point of an isosceles triangle.
 - **y3** - the y co-ordinate for the right base point of an isosceles triangle.
+- **text** - the text string for a text.
 - **fn** - the font name for a text.
 - **fs** - the font size for a text.
 - **fb** - "TRUE" if font bold for a text.
