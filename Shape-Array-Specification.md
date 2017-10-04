@@ -55,7 +55,7 @@ These functions are read only and converted other functions above.
 - **Shapes_Convert** - converts virtual functions to functions between **iMin** and **iMax**.  Then returns new **iMax**. 
 - **Shapes_CalcWidthAndHeight** - (internal use only) calculates total width and height of shapes. 
 - **Group_Add** - adds the shapes as a group with a **name**. 
-- **Group_Flip** - flips a group of shapes around the y axis. 
+- **Group_Flip** - flips a group of shapes by **angle** around the y axis. 
 - **Group_Hide** - hides a group of shapes. 
 - **Group_Move** - moves a group of shapes to (**x**, **y**). 
 - **Group_Remove** - removes a group of shapes. 
