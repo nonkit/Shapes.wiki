@@ -1,6 +1,6 @@
 # Shape Array Specification
 
-Version 2.0.7<br>
+Version 2.0.8<br>
 Nonki Takahashi
 
 ## Purpose
@@ -45,8 +45,8 @@ In the shape array, following indices are used.
 ### Virtual Functions (Read Only)
 These functions are read only and converted other functions above.
 
-- **func** - **trap** (trapezoid) and **hex** (hexagon).
-- **ratio** - relative x position per height for the top left vertex.
+- **func** - **hex** (hexagon), **para** (parallelogram) and **trap** (trapezoid) .
+- **ratio** - relative x position per height for the top left vertex (default value is 0.25). 
 
 ![hexagon](https://github.com/nonkit/Shapes/wiki/Shape%20Array%20Specification_hexagon.PNG) 
 
