@@ -1,6 +1,6 @@
 # Small SVG Specification
 
-## Version 0.41 (DRAFT)
+## Version 0.42 (DRAFT)
 
 May 19, 2019
 Nonki Takahashi
@@ -84,7 +84,7 @@ Polygon element has three attributes points, style and transform. Points attribu
 
 # Line Element
 
-Line element has five attributes x1, y1, x2, y2, and style. And the style attributes has two properties stroke-width and stroke (color). Color format is #rgb, #rrggbb or color names. Transform attributes has one style rotate(a cx cy). A is the rotation angle {"[degree](degree)"}. A point (cx, cy) is the rotation center. 
+Line element has five attributes x1, y1, x2, y2, and style. And the style attributes has two properties stroke-width and stroke (color). Color format is #rgb, #rrggbb or color names. Transform attributes has one style rotate(a cx cy). A is the rotation angle [degree]. A point (cx, cy) is the rotation center. 
 ```
 <svg width="598" height="428">
   <line x1="100" y1="100" x2="200" y2="200" 
@@ -96,7 +96,7 @@ Line element has five attributes x1, y1, x2, y2, and style. And the style attrib
 
 # Text Element
 
-Text element has five attributes.  X attribute is the left co-ordinate of the text.  Y attribute is the base line co-ordinate of the text (**not the top** co-ordinate).  Fill attribute is the text color.  Font-family attribute is the family name of the font.  Font-size attribute is the font height {"[px](px)"}.
+Text element has five attributes.  X attribute is the left co-ordinate of the text.  Y attribute is the base line co-ordinate of the text (**not the top** co-ordinate).  Fill attribute is the text color.  Font-family attribute is the family name of the font.  Font-size attribute is the font height [px].
 ```
 <svg width="598" height="428">
   <text x="10" y="65" fill="#ffa500"
@@ -111,7 +111,7 @@ Text element has five attributes.  X attribute is the left co-ordinate of the te
 - [w3schools.com SVG Tutorial](http://www.w3schools.com/svg/default.asp)
 - [MDN SVG](https://developer.mozilla.org/en-US/docs/Web/SVG)
 ____
-Copyright (c) 2016-2019 Nonki Takahashi.
+Copyright (c) 2014-2019 Nonki Takahashi.
 
 [![Creative Commons License](https://i.creativecommons.org/l/by/4.0/88x31.png)](http://creativecommons.org/licenses/by/4.0/)
 
