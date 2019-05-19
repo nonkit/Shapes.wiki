@@ -1,6 +1,6 @@
 # Shape Array Specification
 
-Version 2.0.8<br>
+Version 2.1.8<br>
 Nonki Takahashi
 
 ## Purpose
@@ -51,16 +51,18 @@ These functions are read only and converted other functions above.
 ![hexagon](https://github.com/nonkit/Shapes/wiki/Shape%20Array%20Specification_hexagon.PNG) 
 
 ### Subroutines
-- **Shapes_Init** - initializes the shape array and the offset **shX** and **shY**.
+- **[Shapes_Init](https://gist.github.com/nonkit/7d271ce5f55b21056450c8e44f1a7732)** - initializes the shape array and the offset **shX** and **shY**.
 - **Shapes_Convert** - converts virtual functions to functions between **iMin** and **iMax**.  Then returns new **iMax**. 
-- **Shapes_CalcWidthAndHeight** - (internal use only) calculates total width and height of shapes. 
-- **Group_Add** - adds the shapes as a group with a **name**. 
-- **Group_Flip** - flips a group of shapes by **angle** around the y axis. 
+- **[Shapes_CalcWidthAndHeight](https://gist.github.com/nonkit/7d271ce5f55b21056450c8e44f1a7732)** - (internal use only) calculates total width and height of shapes. 
+- **[Shapes_CalcRotateZoomPos](https://gist.github.com/nonkit/7d271ce5f55b21056450c8e44f1a7732)** - (internal use only) calculates position for rotated and zoomed shape.
+- **[Group_Add](https://gist.github.com/nonkit/c2b27b8f702313a1c68641bcf30ec2a8)** - adds the shapes as a group with a **name**. 
+- **[Group_Flip](https://gist.github.com/nonkit/3eabefdae4b223f77c90a8755bac3944)** - flips a group of shapes by **angle** around the y axis. 
 - **Group_Hide** - hides a group of shapes. 
-- **Group_Move** - moves a group of shapes to (**x**, **y**). 
+- **[Group_Move](https://gist.github.com/nonkit/5e388d70b95b5ad9001758f35d5db17d)** - moves a group of shapes to (**x**, **y**). 
 - **Group_Remove** - removes a group of shapes. 
-- **Group_Rotate** - rotates a group of shapes by **angle** around the z axis. 
+- **[Group_Rotate](https://gist.github.com/nonkit/6e520577d05505d041a8510d82cd214c)** - rotates a group of shapes by **angle** around the z axis. 
 - **Group_Show** - shows a group of shapes. 
+- **[Group_Zoom](https://gist.github.com/nonkit/37749dbc92f88601d013bc1ef1114e80)** - zooms a group of shapes.
 ___
 ## See Also 
 - [Group Array Specification](https://github.com/nonkit/Anime/wiki/Group-Array-Specification) 
