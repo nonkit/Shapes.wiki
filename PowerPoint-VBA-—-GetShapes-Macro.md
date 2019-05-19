@@ -23,7 +23,7 @@ Following code is a sample of GetShapes macro for PowerPoint VBA.  This macro co
 ## See Also
 - [Small Basic: GetShapes VBA: PowerPoint Macro-Enabled Presentation](http://gallery.technet.microsoft.com/Small-Basic-GetShapes-VBA-f8272e03) (TechNet Gallery)
 ____
-Copyright (c) 2017-2019 Nonki Takahashi.
+Copyright (c) 2015-2019 Nonki Takahashi.
 
 [![Creative Commons License](https://i.creativecommons.org/l/by/4.0/88x31.png)](http://creativecommons.org/licenses/by/4.0/)
 
