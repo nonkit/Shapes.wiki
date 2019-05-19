@@ -20,7 +20,7 @@ Following code is a sample of GetShapes macro for PowerPoint VBA.  This macro co
 - Trapezoid and hexagon are not supported Shapes editor yet.
 ## Source Code
 - [GetShapes.bas](https://gist.github.com/nonkit/24e43173792f9ebe134f789ed07cffbe) (GitHub Gist)
-## See Also
+## Other Resources
 - [Small Basic: GetShapes VBA: PowerPoint Macro-Enabled Presentation](http://gallery.technet.microsoft.com/Small-Basic-GetShapes-VBA-f8272e03) (TechNet Gallery)
 ____
 Copyright (c) 2015-2019 Nonki Takahashi.
