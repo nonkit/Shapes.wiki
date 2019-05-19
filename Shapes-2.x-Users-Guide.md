@@ -1,5 +1,5 @@
 # Shapes 2.x Users Guide
-May 1, 2017
+May 19, 2019
 Nonki Takahashi
 
 ## Download
@@ -49,7 +49,7 @@ Click Pen Width menu and change the pen width.  Click Pen Color menu and select 
 
 ### Grid
 
-TBD
+Click Grid menu to toggle showing grid.
 
 ## Shortcut Keys
 * Ctrl+N - New
@@ -57,3 +57,9 @@ TBD
 * Ctrl+C - Copy
 * Ctrl+V - Paste
 * DEL - Delete
+___
+Copyright (c) 2017-2019 Nonki Takahashi.
+
+[![Creative Commons License](https://i.creativecommons.org/l/by/4.0/88x31.png)](http://creativecommons.org/licenses/by/4.0/)
+
+This work is licensed under a [Creative Commons Attribution 4.0 International License](http://creativecommons.org/licenses/by/4.0/).
