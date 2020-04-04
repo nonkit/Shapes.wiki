@@ -65,9 +65,9 @@ These functions are read only and converted other functions above.
 - **[Group_Zoom](https://gist.github.com/nonkit/37749dbc92f88601d013bc1ef1114e80)** - zooms a group of shapes.
 ___
 ## See Also 
-- [Group Array Specification](https://github.com/nonkit/Anime/wiki/Group-Array-Specification) 
+- [Sprite Array Specification](https://github.com/nonkit/Anime/wiki/Sprite-Array-Specification) 
 ___
-Copyright (c) 2017-2019 Nonki Takahashi.
+Copyright (c) 2017-2020 Nonki Takahashi.
 
 [![Creative Commons License](https://i.creativecommons.org/l/by/4.0/88x31.png)](http://creativecommons.org/licenses/by/4.0/)
 
