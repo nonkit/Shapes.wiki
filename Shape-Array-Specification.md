@@ -1,6 +1,6 @@
 # Shape Array Specification
 
-Version 2.1.8<br>
+Version 2.1.9<br>
 Nonki Takahashi
 
 ## Purpose
@@ -67,8 +67,3 @@ ___
 ## See Also 
 - [Sprite Array Specification](https://github.com/nonkit/Anime/wiki/Sprite-Array-Specification) 
 ___
-Copyright (c) 2017-2020 Nonki Takahashi.
-
-[![Creative Commons License](https://i.creativecommons.org/l/by/4.0/88x31.png)](http://creativecommons.org/licenses/by/4.0/)
-
-This work is licensed under a [Creative Commons Attribution 4.0 International License](http://creativecommons.org/licenses/by/4.0/).
