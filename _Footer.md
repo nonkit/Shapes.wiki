@@ -1,4 +1,4 @@
-Copyright © 2015-2020 Nonki Takahashi.
+Copyright © 2014-2020 Nonki Takahashi.
 
 [![Creative Commons License](https://i.creativecommons.org/l/by/4.0/88x31.png)](http://creativecommons.org/licenses/by/4.0/)
 
