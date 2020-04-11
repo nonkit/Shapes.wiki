@@ -66,4 +66,7 @@ These functions are read only and converted other functions above.
 ___
 ## See Also 
 - [Sprite Array Specification](https://github.com/nonkit/Anime/wiki/Sprite-Array-Specification) 
+
+## Other Languages
+- [[図形配列仕様]] (Japanese)
 ___
