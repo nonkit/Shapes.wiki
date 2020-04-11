@@ -10,51 +10,51 @@
 
 以下のメニューがあります。
 
-* Open と Save
-	* Open
-	* Save
-* Cut、Copy と Paste
-	* Cut
-	* Copy
-	* Paste
-* Shapes
-	* Rectangle
-	* Ellipse
-	* Triangle
-	* Line
-* Pen と Brush
-	* Pen Width
-	* Pen Color
-	* Brush Color
-* Grid
-	* Grid
+* 開くと保存
+	* Open（オープン - 開く）
+	* Save（セーブ - 保存）
+* 切り取り、コピーと貼り付け
+	* Cut（カット - 切り取り）
+	* Copy（コピー）
+	* Paste（ペースト - 貼り付け）
+* 図形
+	* Rectangle（レクタングル - 長方形）
+	* Ellipse（エリプス - 楕円）
+	* Triangle（トライアングル - 三角形）
+	* Line（ライン - 直線）
+* 枠線と塗りつぶし
+	* Pen Width（ペン ウィズ - 枠線の太さ）
+	* Pen Color（ペン カラー - 枠線の色）
+	* Brush Color（ブラシ カラー - 塗りつぶしの色）
+* 方眼罫
+	* Grid（グリッド - 方眼罫）
 
-### Open と Save
+### 開くと保存
 
-Click Open menu to read shapes from saved file. On the textbox on Open popup window, enter filename of the saved SVG.  Or you can paste SVG text to multi-line textbox (filename may be empty).
+Open メニューで図形を保存されたファイルから読み込みます。Open ポｐップアップウィンドウのテキストボックスに保存した SVG のファイル名を入力します。または、SVG のテキストを複数行のテキストボックスに貼り付けることもできます（ファイル名は空になります）。
 
-Click Save menu to save shapes to SVG file.  Enter filename of the SVG file and push [OK] button.  Or on the multi-line textbox on Save popup window, push Ctrl+A and Ctrl+C to copy the source code, paste it to  your text editor and save it as a SVG file.
+図形を SVG ファイルに保存するには、Save メニューをクリックします。SVG ファイルのファイル名を入力し \[OK\] ボタンを押します。または、 Save ポップアップウィンドウの複数行のテキストボックス上で Ctrl+A と Ctrl+C を押し、ソースコードをコピーし、テキストエディターに貼り付け、それを SVG ファイルとして保存することもできます。
 
-### Cut, Copy and Paste
+### 切り取り、コピーと貼り付け
 
-Select a shape and click Cut menu to cut the shape, Copy menu to copy the shape.  After cut or copy, click Paste menu to paste the shape.  Cut and Paste will change the shape z-order also.
+図形のひとつを選択し、切り取るには Cut メニューを、コピーするには Copy メニューをクリックします。切り取りまたはコピー後、Paste をクリックしその図形を貼り付けます。カットアンドペーストはその図形の Z オーダーも変更します。
 
-### Shapes
+### 図形
 
-Click Rectangle, Ellipse, Triangle or Line menu and drag on the window to draw these shapes.  Created shapes can be re-sized or rotated to drag one of the pinches on the shape.  Click twice on the menu to add shapes consecutively.
+Rectangle、Ellipse、Triangle または Line メニューをクリックし、ウィンドウ上でドラッグするとその図形を描画できます。作成された図形はそのピンチの一つをドラッグすることで、サイズを変更したり、回転することができます。連続的に図形を追加する場合はそのメニューを 2 回クリックします。
 
-### Pen and Brush
+### 枠線と塗りつぶし
 
-Click Pen Width menu and change the pen width.  Click Pen Color menu and select pen color.  Click Brush Color menu and select brush color.
+Pen Width メニューをクリックして枠線の太さを変更します。Pen Color メニューをクリックし、枠線の色を選択します。Brush Color メニューをクリックし、塗りつぶしの色を選択します。
 
-### Grid
+### 方眼罫
 
-Click Grid menu to toggle showing grid.
+Grid メニューをクリックし、方眼罫の表示を切り替えます。
 
-## Shortcut Keys
-* Ctrl+N - New
-* Ctrl+X - Cut
-* Ctrl+C - Copy
-* Ctrl+V - Paste
-* DEL - Delete
+## ショートカットキー
+* Ctrl+N - 新規
+* Ctrl+X - 切り取り
+* Ctrl+C - コピー
+* Ctrl+V - 貼り付け
+* DEL - 削除
 ___
