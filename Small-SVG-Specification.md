@@ -111,8 +111,3 @@ Text element has five attributes.  X attribute is the left co-ordinate of the te
 - [w3schools.com SVG Tutorial](http://www.w3schools.com/svg/default.asp)
 - [MDN SVG](https://developer.mozilla.org/en-US/docs/Web/SVG)
 ____
-Copyright (c) 2014-2019 Nonki Takahashi.
-
-[![Creative Commons License](https://i.creativecommons.org/l/by/4.0/88x31.png)](http://creativecommons.org/licenses/by/4.0/)
-
-This work is licensed under a [Creative Commons Attribution 4.0 International License](http://creativecommons.org/licenses/by/4.0/).
