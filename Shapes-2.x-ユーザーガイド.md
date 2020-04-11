@@ -1,19 +1,19 @@
 # Shapes 2.x ユーザーガイド
-2019年5月19日
+2019年5月19日<br>
 たかはしのんき
 
-## Download
+## ダウンロード
 
-Download zip file from [Releases](https://github.com/nonkit/Shapes/releases/tag/v2.2b).
+[Releases](https://github.com/nonkit/Shapes/releases/tag/v2.2b) から zip ファイルをダウンロードします。
 
-## Menu
+## メニュー
 
-There are following menus.
+以下のメニューがあります。
 
-* Open and Save
+* Open と Save
 	* Open
 	* Save
-* Cut, Copy and Paste
+* Cut、Copy と Paste
 	* Cut
 	* Copy
 	* Paste
@@ -22,14 +22,14 @@ There are following menus.
 	* Ellipse
 	* Triangle
 	* Line
-* Pen and Brush
+* Pen と Brush
 	* Pen Width
 	* Pen Color
 	* Brush Color
 * Grid
 	* Grid
 
-### Open and Save
+### Open と Save
 
 Click Open menu to read shapes from saved file. On the textbox on Open popup window, enter filename of the saved SVG.  Or you can paste SVG text to multi-line textbox (filename may be empty).
 
