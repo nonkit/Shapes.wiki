@@ -1,8 +1,8 @@
 # Small SVG Specification
 
-## Version 0.42 (DRAFT)
+## Version 0.5.0 (DRAFT)
 
-May 19, 2019
+April 19, 2020
 Nonki Takahashi
 
 # Overview
@@ -41,7 +41,7 @@ Defines - the 'defs' element defines shapes to reuse.   Grouping - the 'g' eleme
         style="fill:#0000ff;stroke-width:3;stroke:#000000" />
     </g>
   </defs>
-  <use x="10" y="10" xlink:href="#g1" />
+  <use x="10" y="10" href="#g1" />
 </svg>
 ```
 ![](https://github.com/nonkit/Shapes/wiki/Small%20SVG%20Specification%200.3_grouping300.png)
@@ -107,7 +107,7 @@ Text element has five attributes.  X attribute is the left co-ordinate of the te
 ![](https://github.com/nonkit/Shapes/wiki/Small%20SVG%20Specification%200.3_text300.png)
 
 # Reference
-- [Scalable Vector Graphics (SVG) 1.1 (Second Edition)](http://www.w3.org/TR/SVG/Overview.html)
+- [Scalable Vector Graphics (SVG) 2](https://www.w3.org/TR/SVG2/)
 - [w3schools.com SVG Tutorial](http://www.w3schools.com/svg/default.asp)
 - [MDN SVG](https://developer.mozilla.org/en-US/docs/Web/SVG)
 ____
